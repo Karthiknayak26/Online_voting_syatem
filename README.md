@@ -2,6 +2,8 @@
 
 A web-based online voting demo built with **PHP 8.2, Apache, MariaDB, no framework**, designed for student council / campus elections.
 
+**Live Demo:** [https://online-voting-syatem.onrender.com](https://online-voting-syatem.onrender.com)
+
 > **Demo Note:** When hosted on Render's free tier, the container filesystem resets on sleep/restart, so the MariaDB database re-seeds from `database/schema.sql` and votes reset to zero.
 
 ## ✨ Features
